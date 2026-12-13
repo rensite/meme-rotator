@@ -60,6 +60,7 @@
     document.getElementById('mobile-source').srcset = `images/mobile/meme-${number}.webp`;
     image.src = `images/meme-${number}.webp`;
     image.alt = descriptions[index];
+    image.classList.add('is-ready');
   }
 
   return { CACHE_KEY, CACHE_DURATION_MS, selectMeme, init };

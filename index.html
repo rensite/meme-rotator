@@ -25,10 +25,12 @@
       display: block;
       width: 100%;
       height: auto;
+      visibility: hidden;
       border-radius: 14px;
       box-shadow: 0 18px 60px #0008;
       background: #292720;
     }
+    img.is-ready { visibility: visible; }
     @media (max-width: 700px) {
       body { padding: 12px; }
       main { width: min(100%, 430px); }
@@ -42,7 +44,7 @@
       <picture>
         <source id="mobile-source" media="(max-width: 700px)" type="image/webp">
         <source id="desktop-source" type="image/webp">
-        <img id="meme" src="images/meme-01.webp" width="798" height="370" alt="Мем-напоминание не отвлекаться от учёбы" fetchpriority="high">
+        <img id="meme" width="798" height="370" alt="Мем-напоминание не отвлекаться от учёбы" fetchpriority="high">
       </picture>
     </figure>
   </main>
